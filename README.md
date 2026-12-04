@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="BouBlio" height="150">
+  <img src="carrot.svg" alt="BouBlio" height="220">
 </p>
 
 <h1 align="center">BouBlio</h1>
