@@ -17,9 +17,8 @@ screen, with their figure, their abstract and a link to the paper. Swipe up for 
 the bookmark to keep it in your reading list.
 
 <p align="center">
-  <img src="screenshot-feed.png" alt="A paper in the BouBlio feed, with its score and abstract" width="420">
-  &nbsp;
-  <img src="screenshot-reading-list.png" alt="The BouBlio reading list" width="420">
+  <img src="screenshot-feed.png" alt="A paper in the BouBlio feed, with its score and abstract" width="48%">
+  <img src="screenshot-reading-list.png" alt="The BouBlio reading list" width="48%">
 </p>
 
 ## What BouBlio does
